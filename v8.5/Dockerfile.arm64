@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/caddy:latest-arm64@sha256:fbfbb784f0852b786a56abdd9594d03747d28f5ff782c150ecdad9c12cebc320
+FROM ghcr.io/dockhippie/caddy:latest-arm64@sha256:c5890425fdf609b0a628385b966a7d2ebec9c5ecf91faf82601ce4b069042307
 
 WORKDIR /srv/www
 CMD ["/usr/bin/container"]
